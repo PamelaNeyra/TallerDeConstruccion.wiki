@@ -1,4 +1,4 @@
-DELIMITER//
+DELIMITER //
 CREATE PROCEDURE SP_Listar_Presentaciones (id_planta INT)
 BEGIN
 	DECLARE cursor_lista CURSOR FOR SELECT id_presentacion, descripcion FROM presentacion  WHERE presentacion.id_planta=id_planta;
